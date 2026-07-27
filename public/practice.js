@@ -25,7 +25,7 @@ function setCoach(pose, caption) {
 	if (!coach) return;
 	const character = CHARACTERS[coachId] || CHARACTERS.leo;
 	coach.innerHTML = `
-		<img src="${characterSrc(coachId, pose)}" alt="${character.name} ${pose}" width="180" height="180" decoding="async" />
+		<img src="${characterSrc(coachId, pose)}" alt="${character.name} ${pose}" width="72" height="72" decoding="async" />
 		<p class="coach-caption">${escapeHtml(caption)}</p>
 	`;
 	coach.dataset.pose = pose;
@@ -77,7 +77,10 @@ function renderCard() {
 
 	stage.innerHTML = `
 		<div class="flash-card">
-			<p class="direction">${direction}</p>
+			<div class="round-meta">
+				<p class="direction">${direction}</p>
+				<p class="round-count">${index + 1} / ${cards.length}</p>
+			</div>
 			<p class="prompt">${escapeHtml(card.prompt)}</p>
 			<p class="hint">${card.audioHint && !revealed ? `Hint: ${escapeHtml(card.audioHint)}` : "&nbsp;"}</p>
 			${

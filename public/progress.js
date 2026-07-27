@@ -21,7 +21,7 @@ try {
 
 	if (guideEl) {
 		guideEl.innerHTML = `
-			<img src="${characterSrc("kiki", pose)}" alt="Kiki the Koala" width="200" height="200" decoding="async" />
+			<img src="${characterSrc("kiki", pose)}" alt="Kiki the Koala" width="72" height="72" decoding="async" />
 			<p class="coach-caption">${caption}</p>
 		`;
 	}

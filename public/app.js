@@ -49,8 +49,8 @@ async function loadLessons() {
 					id,
 					pose: "idle",
 					className: "lesson-mascot",
-					width: 96,
-					height: 96,
+					width: 72,
+					height: 72,
 					alt: `${guide.name} guides ${lesson.title}`,
 				})}
 				<div class="lesson-copy">
