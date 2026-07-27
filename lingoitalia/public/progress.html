@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Progress — LingoItalia</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/styles.css" />
+	</head>
+	<body>
+		<div class="atmosphere" aria-hidden="true"></div>
+		<header class="site-header">
+			<a class="brand" href="/">LingoItalia</a>
+			<nav class="nav">
+				<a href="/#lessons">Lessons</a>
+				<a href="/practice.html">Practice</a>
+				<a href="/progress.html" aria-current="page">Progress</a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="section narrow progress-layout">
+				<aside id="progress-guide" class="practice-coach" aria-live="polite"></aside>
+				<div>
+					<header class="section-head">
+						<h1>Your progress</h1>
+						<p>Answers are saved to D1 with an anonymous learner cookie.</p>
+					</header>
+					<div id="progress-summary" class="progress-summary"></div>
+					<div id="progress-list" class="progress-list" aria-live="polite">
+						<p class="muted">Loading progress…</p>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<script type="module" src="/progress.js"></script>
+	</body>
+</html>
