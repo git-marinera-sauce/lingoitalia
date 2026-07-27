@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Practice — LingoItalia</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/styles.css" />
+	</head>
+	<body>
+		<div class="atmosphere practice-bg" aria-hidden="true"></div>
+		<header class="site-header">
+			<a class="brand" href="/">LingoItalia</a>
+			<nav class="nav">
+				<a href="/#lessons">Lessons</a>
+				<a href="/practice.html" aria-current="page">Practice</a>
+				<a href="/progress.html">Progress</a>
+			</nav>
+		</header>
+
+		<main class="practice-main">
+			<section class="section narrow">
+				<header class="section-head">
+					<h1>Practice</h1>
+					<p id="practice-subtitle">Flip a card, then check yourself.</p>
+				</header>
+
+				<div class="practice-controls">
+					<label>
+						Lesson
+						<select id="lesson-filter">
+							<option value="">All lessons</option>
+						</select>
+					</label>
+					<button type="button" class="btn ghost" id="reshuffle">
+						New round
+					</button>
+				</div>
+
+				<div id="card-stage" class="card-stage" aria-live="polite">
+					<p class="muted">Loading cards…</p>
+				</div>
+			</section>
+		</main>
+
+		<script type="module" src="/practice.js"></script>
+	</body>
+</html>
