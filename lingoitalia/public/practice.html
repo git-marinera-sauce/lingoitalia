@@ -24,26 +24,29 @@
 		</header>
 
 		<main class="practice-main">
-			<section class="section narrow">
-				<header class="section-head">
-					<h1>Practice</h1>
-					<p id="practice-subtitle">Flip a card, then check yourself.</p>
-				</header>
+			<section class="section narrow practice-layout">
+				<aside id="practice-coach" class="practice-coach" aria-live="polite"></aside>
+				<div class="practice-panel">
+					<header class="section-head">
+						<h1>Practice</h1>
+						<p id="practice-subtitle">Flip a card, then check yourself.</p>
+					</header>
 
-				<div class="practice-controls">
-					<label>
-						Lesson
-						<select id="lesson-filter">
-							<option value="">All lessons</option>
-						</select>
-					</label>
-					<button type="button" class="btn ghost" id="reshuffle">
-						New round
-					</button>
-				</div>
+					<div class="practice-controls">
+						<label>
+							Lesson
+							<select id="lesson-filter">
+								<option value="">All lessons</option>
+							</select>
+						</label>
+						<button type="button" class="btn ghost" id="reshuffle">
+							New round
+						</button>
+					</div>
 
-				<div id="card-stage" class="card-stage" aria-live="polite">
-					<p class="muted">Loading cards…</p>
+					<div id="card-stage" class="card-stage" aria-live="polite">
+						<p class="muted">Loading cards…</p>
+					</div>
 				</div>
 			</section>
 		</main>

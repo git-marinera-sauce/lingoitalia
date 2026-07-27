@@ -8,6 +8,7 @@ Italian learning MVP on **Cloudflare Workers** + **D1**.
 - Practice flashcards (IT↔EN) with local pronunciation hints
 - Anonymous learner progress stored in D1 (cookie-based)
 - Static UI served from Worker assets
+- Animal coach mascots (Leo, Pip, Coco, Bella, Kiki) cut from the character sheet with transparent backgrounds
 
 ## Quick start
 
